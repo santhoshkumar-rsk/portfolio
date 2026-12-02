@@ -11,13 +11,13 @@ class PortfolioData {
   // Highlight Stats
   static const List<StatMetricEntity> stats = [
     StatMetricEntity(
-      value: "3.5+",
+      value: "3.6+",
       label: "Years Experience",
       sublabel: "Cross-platform mobile & web",
       icon: Icons.timeline_rounded,
     ),
     StatMetricEntity(
-      value: "5+",
+      value: "7+",
       label: "Production Apps",
       sublabel: "Delivered to App & Play Stores",
       icon: Icons.rocket_launch_rounded,
@@ -65,6 +65,8 @@ class PortfolioData {
         "Clean Architecture",
         "BLoC",
         "GetX",
+        "Provider",
+        "Riverpod",
         "MVVM",
         "MVC",
         "SOLID Principles",
@@ -77,9 +79,12 @@ class PortfolioData {
       icon: Icons.cloud_done_rounded,
       skills: [
         "REST APIs",
+        "WebSockets",
         "Firebase Auth",
         "Firestore",
         "FCM Push Notifications",
+        "Google Maps",
+        "Deep Linking",
         "Offline-First Sync",
       ],
     ),
@@ -187,6 +192,53 @@ class PortfolioData {
 
   // Featured Projects with Exact Store Links
   static const List<ProjectEntity> projects = [
+    ProjectEntity(
+      id: "veritas-finance",
+      title: "Veritas Finance",
+      category: "Finance Application",
+      badge: "1L+ Play Store Downloads",
+      description:
+          "Production finance application with 1L+ downloads on the Google Play Store, hardened with multiple security restrictions and VAPT remediation to protect sensitive financial data and user transactions.",
+      highlights: [
+        "Worked on a production finance application with 1L+ downloads on the Play Store.",
+        "Implemented and enforced multiple security restrictions and safety measures to protect sensitive financial data and user transactions.",
+        "Identified and fixed VAPT (Vulnerability Assessment and Penetration Testing) issues, strengthening the application's security posture.",
+      ],
+      technologies: [
+        "Flutter",
+        "Dart",
+        "Security Hardening",
+        "VAPT Remediation",
+        "Android",
+        "iOS",
+      ],
+      iconAsset: "assets/png/work-exp.png",
+      playStoreUrl:
+          "https://play.google.com/store/apps/details?id=com.veritas.unified&pcampaignid=web_share",
+    ),
+    ProjectEntity(
+      id: "kariot-cmwssb",
+      title: "Kariot & CMWSSB – Bulk Metering",
+      category: "Government / Utility Domain",
+      badge: "Smart Water Management",
+      description:
+          "Water management and bulk metering mobile platform for Kariot and CMWSSB (Chennai Metropolitan Water Supply and Sewerage Board), supporting field monitoring and operational water supply workflows.",
+      highlights: [
+        "Developed mobile application features for a water management system supporting monitoring and operational workflows.",
+        "Contributed to the CMWSSB (Chennai Metropolitan Water Supply and Sewerage Board) bulk metering application — a government utility platform.",
+        "Supported field and operational use-cases related to bulk metering and water supply management.",
+      ],
+      technologies: [
+        "Flutter",
+        "Dart",
+        "IoT / Utility",
+        "REST APIs",
+        "Android",
+      ],
+      iconAsset: "assets/png/work-exp.png",
+      playStoreUrl:
+          "https://play.google.com/store/apps/details?id=com.cmwssb.bulkMeter&pcampaignid=web_share",
+    ),
     ProjectEntity(
       id: "clean-n-drive",
       title: "Clean N Drive",

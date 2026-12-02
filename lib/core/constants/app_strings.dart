@@ -20,6 +20,7 @@ class AppStrings {
   static const String navEducation = "Education";
   static const String navContact = "Contact";
   static const String resumeDownload = "Resume";
+  static const String resumeFileName = "Santhoshkumar_R_Resume.pdf";
   static const String statusAvailable = "Available for Flutter Roles";
 
   // Hero Section
@@ -33,7 +34,7 @@ class AppStrings {
     "Clean Architecture Advocate.",
   ];
   static const String heroDescription =
-      "Flutter Developer with 3.5+ years of experience building and maintaining cross-platform applications for Android, iOS, Web, and Windows using Flutter and Dart. Skilled in BLoC, GetX, Clean Architecture, MVVM, and REST APIs.";
+      "Flutter Developer with 3.6+ years of experience building and maintaining cross-platform applications for Android, iOS, Web, and Windows using Flutter and Dart. Skilled in BLoC, GetX, Clean Architecture, MVVM, and REST APIs.";
   static const String btnDownloadResume = "Download Resume";
   static const String btnViewProjects = "View Projects";
 

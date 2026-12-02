@@ -93,7 +93,7 @@ class AboutSection extends StatelessWidget {
           ),
           const SizedBox(height: 20),
           Text(
-            "I am a passionate Flutter Developer with 3.5+ years of hands-on experience building, architecting, and optimizing production applications for Android, iOS, Web, and Windows.",
+            "I am a passionate Flutter Developer with 3.6+ years of hands-on experience building, architecting, and optimizing production applications for Android, iOS, Web, and Windows.",
             style: GoogleFonts.lexendDeca(
               fontSize: 15,
               height: 1.7,

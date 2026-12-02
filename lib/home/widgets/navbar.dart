@@ -3,6 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:portfolio/common.dart';
 import 'package:portfolio/core/constants/app_strings.dart';
 import 'package:portfolio/core/theme/app_colors.dart';
+import 'package:portfolio/core/utils/resume_downloader.dart';
 
 class Navbar extends StatefulWidget {
   const Navbar({super.key});
@@ -87,7 +88,7 @@ class _NavbarState extends State<Navbar> {
 
                 // Resume Button
                 InkWell(
-                  onTap: () => scrollToKey(contactKey),
+                  onTap: downloadResume,
                   hoverColor: Colors.transparent,
                   borderRadius: BorderRadius.circular(20),
                   child: Container(
@@ -181,22 +182,50 @@ class _NavbarState extends State<Navbar> {
       color: AppColors.cardBg,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       onSelected: (val) {
+        if (val == AppStrings.resumeDownload) {
+          downloadResume();
+          return;
+        }
         final match = items.firstWhere((it) => it["label"] == val);
         _onNavTap(val, match["key"] as GlobalKey);
       },
-      itemBuilder: (_) => items.map((item) {
-        final label = item["label"] as String;
-        return PopupMenuItem(
-          value: label,
-          child: Text(
-            label,
-            style: GoogleFonts.lexendDeca(
-              color: AppColors.textPrimary,
-              fontSize: 14,
+      itemBuilder: (_) => [
+        ...items.map((item) {
+          final label = item["label"] as String;
+          return PopupMenuItem(
+            value: label,
+            child: Text(
+              label,
+              style: GoogleFonts.lexendDeca(
+                color: AppColors.textPrimary,
+                fontSize: 14,
+              ),
             ),
+          );
+        }),
+        PopupMenuItem(
+          value: AppStrings.resumeDownload,
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(
+                Icons.file_download_outlined,
+                color: AppColors.secondary,
+                size: 16,
+              ),
+              const SizedBox(width: 8),
+              Text(
+                AppStrings.btnDownloadResume,
+                style: GoogleFonts.lexendDeca(
+                  color: AppColors.secondary,
+                  fontWeight: FontWeight.w600,
+                  fontSize: 14,
+                ),
+              ),
+            ],
           ),
-        );
-      }).toList(),
+        ),
+      ],
     );
   }
 }

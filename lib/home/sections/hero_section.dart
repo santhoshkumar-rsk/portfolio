@@ -6,6 +6,7 @@ import 'package:lottie/lottie.dart';
 import 'package:portfolio/common.dart';
 import 'package:portfolio/core/constants/app_strings.dart';
 import 'package:portfolio/core/theme/app_colors.dart';
+import 'package:portfolio/core/utils/resume_downloader.dart';
 import 'package:portfolio/data/portfolio_data.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -273,7 +274,7 @@ class _HeroSectionState extends State<HeroSection> with TickerProviderStateMixin
           children: [
             // Download / View Resume
             InkWell(
-              onTap: () => scrollToKey(contactKey),
+              onTap: downloadResume,
               hoverColor: Colors.transparent,
               borderRadius: BorderRadius.circular(30),
               child: Container(
